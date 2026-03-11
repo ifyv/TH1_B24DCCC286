@@ -46,12 +46,22 @@
 	path: '/bai1',
 	name: 'Bài 1',
 	icon: 'PlayCircleOutlined',
-	component: './Bai1',
+	component: '@/pages/Bai1',
     },
 	{
     path: '/bai-2',
     name: 'Bài 2',
     component: '@/pages/Bai2',
+	},
+    {
+        path: '/bai1-th2',
+        name: 'Bai 1 TH2',
+        component: '@/pages/Bai1TH2',
+    },
+	{
+		path: '/bai2-th2',
+		name: 'Bai 2 TH2',
+		component: '@/pages/Bai2TH2',
 	},
 
  
