@@ -1,4 +1,6 @@
-﻿export default [
+﻿import path from "path";
+
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -62,6 +64,11 @@
 		path: '/bai2-th2',
 		name: 'Bai 2 TH2',
 		component: '@/pages/Bai2TH2',
+	},
+	{
+		path: '/th03',
+		name: 'TH03 - Quản lý đặt lịch',
+		component: '@/pages/TH03',
 	},
 
  
