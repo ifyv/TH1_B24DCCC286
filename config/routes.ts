@@ -70,7 +70,33 @@ export default [
 		name: 'TH03 - Quản lý đặt lịch',
 		component: '@/pages/TH03',
 	},
-
+	{
+		name: 'Câu Lạc Bộ',
+		path: '/quan-ly-clb',
+		icon: 'team',
+		routes: [
+			{
+				name: 'Danh Sách CLB',
+				path: 'danh-sach',
+				component: './QuanLyCLB/DanhSach',
+			},
+			{
+				name: 'Đơn Đăng Ký',
+				path: 'don-dang-ky',
+				component: './QuanLyCLB/DonDangKy',
+			},
+			{
+				name: 'Thành Viên',
+				path: 'thanh-vien',
+				component: './QuanLyCLB/ThanhVien',
+			},
+			{
+				name: 'Báo Cáo',
+				path: 'bao-cao',
+				component: './QuanLyCLB/BaoCao',
+			},
+		],
+	},
  
 
 	// DANH MUC HE THONG
