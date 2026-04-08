@@ -97,7 +97,7 @@ export default [
 			},
 		],
 	},
- 
+
 
 	// DANH MUC HE THONG
 	// {
@@ -112,6 +112,62 @@ export default [
 	// 		},
 	// 	],
 	// },
+
+	{
+		name: 'Câu Lạc Bộ',
+		path: '/quan-ly-clb',
+		icon: 'team',
+		routes: [
+			{
+				name: 'Danh Sách CLB',
+				path: 'danh-sach',
+				component: './QuanLyCLB/DanhSach',
+			},
+			{
+				name: 'Đơn Đăng Ký',
+				path: 'don-dang-ky',
+				component: './QuanLyCLB/DonDangKy',
+			},
+			{
+				name: 'Thành Viên',
+				path: 'thanh-vien',
+				component: './QuanLyCLB/ThanhVien',
+			},
+			{
+				name: 'Báo Cáo',
+				path: 'bao-cao',
+				component: './QuanLyCLB/BaoCao',
+			},
+		],
+	},
+
+	{
+		name: 'Du Lịch',
+		path: '/travel',
+		icon: 'compass',
+		routes: [
+			{
+				name: 'Khám Phá',
+				path: 'home',
+				component: './Travel/Home',
+			},
+			{
+				name: 'Lịch Trình',
+				path: 'planner',
+				component: './Travel/Planner',
+			},
+			{
+				name: 'Điểm Đến (Admin)',
+				path: 'admin/destinations',
+				component: './Travel/Admin/Destinations',
+			},
+			{
+				name: 'Thống Kê (Admin)',
+				path: 'admin/dashboard',
+				component: './Travel/Admin/Dashboard',
+			},
+		],
+	},
 
 	{
 		path: '/notification',
