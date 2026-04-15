@@ -168,6 +168,18 @@ export default [
 			},
 		],
 	},
+	{
+		name: 'Trường Học',
+		path: '/truong-hoc',
+		icon: 'bank',
+		routes: [
+			{
+				name: 'Phòng Học',
+				path: 'phong-hoc',
+				component: './QuanLyPhongHoc',
+			},
+		],
+	},
 
 	{
 		path: '/notification',
