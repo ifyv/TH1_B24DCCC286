@@ -1,4 +1,4 @@
-﻿import path from "path";
+import path from "path";
 
 export default [
 	{
@@ -165,6 +165,39 @@ export default [
 				name: 'Thống Kê (Admin)',
 				path: 'admin/dashboard',
 				component: './Travel/Admin/Dashboard',
+			},
+		],
+	},
+	{
+		name: 'Blog Cá Nhân',
+		path: '/blog',
+		icon: 'read',
+		routes: [
+			{
+				name: 'Trang Chủ',
+				path: 'home',
+				component: './Blog/Home',
+			},
+			{
+				name: 'Chi Tiết Bài Viết',
+				path: 'post/:slug',
+				component: './Blog/PostDetail',
+				hideInMenu: true,
+			},
+			{
+				name: 'Giới Thiệu',
+				path: 'about',
+				component: './Blog/About',
+			},
+			{
+				name: 'Quản Lý Bài Viết',
+				path: 'admin/posts',
+				component: './Blog/Admin/PostManagement',
+			},
+			{
+				name: 'Quản Lý Thẻ',
+				path: 'admin/tags',
+				component: './Blog/Admin/TagManagement',
 			},
 		],
 	},
