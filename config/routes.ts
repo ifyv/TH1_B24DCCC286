@@ -202,6 +202,28 @@ export default [
 		],
 	},
 	{
+		name: 'Quản Lý Công Việc',
+		path: '/task-management',
+		icon: 'project',
+		routes: [
+			{
+				name: 'Dashboard',
+				path: 'dashboard',
+				component: './TaskManagement/Dashboard',
+			},
+			{
+				name: 'Kanban Board',
+				path: 'kanban',
+				component: './TaskManagement/KanbanBoard',
+			},
+			{
+				name: 'Danh Sách Task',
+				path: 'list',
+				component: './TaskManagement/TaskList',
+			},
+		],
+	},
+	{
 		name: 'Trường Học',
 		path: '/truong-hoc',
 		icon: 'bank',
